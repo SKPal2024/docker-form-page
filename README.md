@@ -67,3 +67,13 @@ docker compose down -v
 
 - The application uses MongoDB at mongodb://mongo:27017/userdb inside the Docker network.
 - The database is also exposed on port 27017 for local access if needed.
+
+webpage 👇👇
+
+![alt text]({99EB9683-9DB0-4AD8-8291-FC0F3D0019A3}.png)
+
+
+
+mongodb compass page 👇👇
+
+![alt text]({3AE17913-2DB5-47DB-B4BE-663FF838BF6F}.png)
